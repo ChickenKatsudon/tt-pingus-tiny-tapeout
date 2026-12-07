@@ -1,6 +1,9 @@
-![](../../workflows/gds/badge.svg) ![](../../workflows/docs/badge.svg) ![](../../workflows/wokwi_test/badge.svg) ![](../../workflows/fpga/badge.svg)
+![](../../workflows/gds/badge.svg) ![](../../workflows/docs/badge.svg) ![](../../workflows/test/badge.svg) ![](../../workflows/fpga/badge.svg)
 
-# Tiny Tapeout Wokwi Project Template
+# Gymnopedie Synth
+
+A tiny one-voice synthesizer chip. Flip a switch and it plays the melody of Erik Satie's
+*Gymnopedie No. 1*; or use the other switches as a little keyboard and play your own tunes.
 
 - [Read the documentation for project](docs/info.md)
 
@@ -10,11 +13,11 @@ Tiny Tapeout is an educational project that aims to make it easier and cheaper t
 
 To learn more and get started, visit https://tinytapeout.com.
 
-## Wokwi Projects
+## Where things are
 
-Edit the [info.yaml](info.yaml) and change the `wokwi_id` to the ID of your Wokwi project. You can find the ID in the URL of your project, it's the big number after `wokwi.com/projects/`.
-
-The GitHub action will automatically fetch the digital netlist from Wokwi and build the ASIC files.
+- [src/project.v](src/project.v): the Verilog design (the song, the note table, the sound generator)
+- [test/test.py](test/test.py): cocotb tests that check every note's pitch and timing
+- [test/audio_preview.cpp](test/audio_preview.cpp): simulates the chip and writes a WAV file so you can hear it
 
 ## Enable GitHub actions to build the results page
 
